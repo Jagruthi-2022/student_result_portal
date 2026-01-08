@@ -45,14 +45,7 @@ class studentMarks:
             return "Fail"
 
 
-# result = studentMarks("Jhon will smith",4213,{"Telugu":85,"Hindi":78,"English":92,"Maths":88,"Science":76,"Social":81})
-# print("Student Name:",result.name)
-# print("student id:",result.id)
-# print("Student marks:",result.marks)
-# print("Total marks:",result.totalMarks())
-# print("Average marks:",result.averageMarks())
-# print("Subject-wise grades:",result.grade())
-# print("Final Grade:",result.fingrade())
+
 
 
 
